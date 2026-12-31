@@ -108,3 +108,6 @@ function update(dt,time){const input=getInputs();let ix=input.x,iy=input.y,len=M
 }
 function animate(){requestAnimationFrame(animate);const dt=Math.min(clock.getDelta(),.05);const time=clock.elapsedTime;if(started)update(dt,time);renderer.render(scene,camera)}animate();
 document.querySelector('#loading').classList.add('off');
+</script>
+</body>
+</html>
